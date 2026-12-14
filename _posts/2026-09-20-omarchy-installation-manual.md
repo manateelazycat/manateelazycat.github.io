@@ -133,6 +133,8 @@ hyprctl configerrors
 
 [Touchpad](https://github.com/awkent01/omarchy-touchpad-widget)：在 Omarchy 顶栏管理触控板开关、滚动和指针速度、自然滚动、轻触点击、输入时禁用及点击指法
 
+[Mouse](https://github.com/wouldja/omarchy-mouse)：在 Omarchy 顶栏可视化调节鼠标指针速度、加速模式、滚轮速度、自然滚动、主按键切换及常用触控板设置
+
 截图工具使用 omarchy-screenshot，安装命令：
 
 ```bash
